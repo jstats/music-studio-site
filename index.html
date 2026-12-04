@@ -1,0 +1,1373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- EDIT: Update the page title and description with your niece's name and city -->
+  <title>Harmony Studio | Piano &amp; Violin Lessons for Children, Exams &amp; Orchestra</title>
+  <meta name="description" content="Private piano and violin lessons for children, graded music exam preparation (ABRSM/Trinity), and school or youth orchestra audition coaching." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --cream: #FAF7F2;
+      --cream-dark: #F1EAE0;
+      --white: #FFFFFF;
+      --navy: #14213D;
+      --navy-light: #1F3259;
+      --gold: #C59B43;
+      --gold-dark: #A67F2E;
+      --gold-soft: #F7EFE0;
+      --text: #2B2D42;
+      --muted: #5C6274;
+      --border: #E5DEC9;
+      --success: #1E6F50;
+      --radius: 14px;
+      --shadow: 0 10px 30px rgba(20, 33, 61, 0.08);
+      --max-w: 1120px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--cream);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Playfair Display', Georgia, serif;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header & Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 247, 242, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--navy);
+    }
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      font-size: 1.1rem;
+    }
+    nav.nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--navy);
+    }
+    nav.nav-links a:hover { color: var(--gold-dark); }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+    .lang-toggle button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+    .lang-toggle button.active {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: all 0.2s ease;
+    }
+    .btn-primary {
+      background: var(--navy);
+      color: var(--white);
+    }
+    .btn-primary:hover {
+      background: var(--navy-light);
+      transform: translateY(-1px);
+    }
+    .btn-gold {
+      background: var(--gold);
+      color: var(--navy);
+    }
+    .btn-gold:hover {
+      background: var(--gold-dark);
+      color: var(--white);
+    }
+    .btn-outline {
+      background: transparent;
+      border-color: var(--navy);
+      color: var(--navy);
+    }
+    .btn-outline:hover {
+      background: var(--navy);
+      color: var(--white);
+    }
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      color: var(--navy);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 72px 0 64px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-block;
+      background: var(--gold-soft);
+      color: var(--gold-dark);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 4vw, 3.25rem);
+      margin-bottom: 18px;
+    }
+    .hero p.lead {
+      font-size: 1.08rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      max-width: 560px;
+    }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .hero-media {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      background: linear-gradient(145deg, var(--navy), var(--navy-light));
+      min-height: 380px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      min-height: 380px;
+      object-fit: cover;
+    }
+    .photo-fallback {
+      padding: 36px;
+      text-align: center;
+      color: var(--cream);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+    .photo-fallback .note-icon {
+      font-size: 3rem;
+      color: var(--gold);
+    }
+
+    /* Sections */
+    section { padding: 72px 0; }
+    section.alt { background: var(--white); }
+    .section-head {
+      text-align: center;
+      max-width: 660px;
+      margin: 0 auto 44px;
+    }
+    .section-head h2 {
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      margin-bottom: 12px;
+    }
+    .section-head p { color: var(--muted); }
+
+    /* Program Cards */
+    .cards-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .card {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    section:not(.alt) .card { background: var(--white); }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+    .card-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--gold-soft);
+      color: var(--gold-dark);
+      display: grid;
+      place-items: center;
+      font-size: 1.35rem;
+    }
+    .card h3 { font-size: 1.3rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .card ul {
+      list-style: none;
+      margin-top: 4px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.9rem;
+      color: var(--text);
+    }
+    .card ul li::before {
+      content: "✓ ";
+      color: var(--gold-dark);
+      font-weight: 700;
+    }
+
+    /* Interactive Lesson Finder */
+    .finder-box {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: var(--shadow);
+    }
+    .finder-box h2, .finder-box h3 { color: var(--white); }
+    .finder-box p.sub { color: #D4DCEB; margin-top: 8px; }
+    .finder-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
+      margin-top: 28px;
+      align-items: start;
+    }
+    .q-group { margin-bottom: 20px; }
+    .q-label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+    .choice-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .choice-btn {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 10px;
+      padding: 10px 16px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .choice-btn:hover { background: rgba(255, 255, 255, 0.16); }
+    .choice-btn.selected {
+      background: var(--gold);
+      color: var(--navy);
+      border-color: var(--gold);
+      font-weight: 700;
+    }
+    .finder-result {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(197, 155, 67, 0.45);
+      border-radius: 16px;
+      padding: 26px;
+    }
+    .result-badge {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .result-meta {
+      margin: 14px 0 20px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 0.92rem;
+      color: #E8EDF7;
+    }
+
+    /* About Section */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .about-photo {
+      border-radius: 18px;
+      overflow: hidden;
+      background: linear-gradient(145deg, var(--cream-dark), var(--gold-soft));
+      min-height: 360px;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .about-photo img {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      object-fit: cover;
+    }
+    .about-photo .photo-fallback { color: var(--navy); }
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-top: 22px;
+    }
+    .highlight-item {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    /* Testimonials */
+    .quote-card p.quote {
+      font-style: italic;
+      color: var(--text);
+      font-size: 0.96rem;
+    }
+    .quote-author {
+      margin-top: auto;
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--navy);
+    }
+
+    /* Booking Form */
+    .booking-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px;
+      box-shadow: var(--shadow);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group.full { grid-column: 1 / -1; }
+    .form-group label {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: var(--cream);
+      color: var(--text);
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: 2px solid var(--gold);
+      background: var(--white);
+    }
+    .hidden-field { display: none; }
+    .form-status {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: 10px;
+      font-size: 0.93rem;
+      font-weight: 500;
+      display: none;
+    }
+    .form-status.success {
+      display: block;
+      background: #E8F6EF;
+      color: var(--success);
+      border: 1px solid #B7E4CE;
+    }
+    .form-status.error {
+      display: block;
+      background: #FDECEC;
+      color: #A61B1B;
+      border: 1px solid #F5C2C2;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy);
+      color: #D4DCEB;
+      padding: 44px 0 32px;
+      font-size: 0.9rem;
+    }
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .footer-brand { color: var(--white); font-family: 'Playfair Display', serif; font-size: 1.25rem; }
+    .footer-bottom {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: #A9B6CE;
+    }
+
+    /* Floating Studio Assistant (Built-in Bilingual FAQ Widget) */
+    .assistant-fab {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 200;
+      background: var(--navy);
+      color: var(--white);
+      border: 2px solid var(--gold);
+      border-radius: 999px;
+      padding: 12px 18px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      box-shadow: 0 10px 25px rgba(20, 33, 61, 0.28);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .assistant-panel {
+      position: fixed;
+      right: 22px;
+      bottom: 82px;
+      width: 340px;
+      max-width: calc(100vw - 32px);
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 18px 40px rgba(20, 33, 61, 0.22);
+      z-index: 201;
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .assistant-panel.open { display: flex; }
+    .assistant-header {
+      background: var(--navy);
+      color: var(--white);
+      padding: 14px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .assistant-header button {
+      background: none;
+      border: none;
+      color: var(--white);
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+    .assistant-body {
+      padding: 16px;
+      max-height: 360px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: var(--cream);
+    }
+    .bot-msg {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+    .faq-chips {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .faq-chip {
+      text-align: left;
+      background: var(--gold-soft);
+      border: 1px solid var(--border);
+      color: var(--navy);
+      padding: 9px 12px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .faq-chip:hover { background: var(--gold); color: var(--navy); }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid, .cards-3, .finder-grid, .about-grid {
+        grid-template-columns: 1fr;
+      }
+      nav.nav-links {
+        display: none;
+        position: absolute;
+        top: 74px;
+        left: 0;
+        right: 0;
+        background: var(--cream);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        padding: 18px 20px;
+        gap: 14px;
+      }
+      nav.nav-links.open { display: flex; }
+      .menu-btn { display: inline-flex; }
+      .nav-actions .btn-primary { display: none; }
+    }
+    @media (max-width: 600px) {
+      .form-grid, .highlights { grid-template-columns: 1fr; }
+      .finder-box, .booking-wrap { padding: 24px 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav-bar">
+      <!-- EDIT: Replace "Harmony Studio" with your niece's studio or personal name -->
+      <a href="#" class="brand">
+        <span class="brand-mark" aria-hidden="true">&#9835;</span>
+        <span>Harmony Studio</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#programs" data-i18n="nav_programs">Programs</a>
+        <a href="#finder" data-i18n="nav_finder">Lesson Finder</a>
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#testimonials" data-i18n="nav_testimonials">Testimonials</a>
+        <a href="#book" data-i18n="nav_book">Book Trial</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" id="btnEn" class="active" onclick="setLanguage('en')">English</button>
+          <button type="button" id="btnSw" onclick="setLanguage('sw')">Kiswahili</button>
+        </div>
+        <a href="#book" class="btn btn-primary" data-i18n="nav_cta">Book a Trial</a>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Toggle menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow" data-i18n="hero_eyebrow">Piano &amp; Violin Lessons • In-Person &amp; Online</span>
+          <h1 data-i18n="hero_title">Joyful, Structured Piano &amp; Violin Lessons for Young Musicians</h1>
+          <p class="lead" data-i18n="hero_lead">
+            Personalized one-on-one instruction for children, graded music exam candidates (ABRSM &amp; Trinity), and students preparing for school or youth orchestra auditions.
+          </p>
+          <div class="hero-ctas">
+            <a href="#book" class="btn btn-primary" data-i18n="hero_cta_primary">Book a Trial Lesson</a>
+            <a href="#finder" class="btn btn-outline" data-i18n="hero_cta_secondary">Try the Lesson Finder</a>
+          </div>
+          <div class="hero-badges">
+            <span data-i18n="badge_1">&#10003; Ages 5 to 18</span>
+            <span data-i18n="badge_2">&#10003; ABRSM &amp; Trinity Exam Prep</span>
+            <span data-i18n="badge_3">&#10003; Orchestra Audition Coaching</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <!-- EDIT: Drop hero.jpg into the images/ folder -->
+          <img
+            src="images/hero.jpg"
+            alt="Piano and violin lesson studio"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="photo-fallback">
+            <div class="note-icon">&#127929; &#127931;</div>
+            <strong data-i18n="hero_photo_placeholder">Add your photo at images/hero.jpg</strong>
+            <span style="font-size:0.88rem; opacity:0.85;" data-i18n="hero_photo_hint">A warm photo of the teacher with a piano or violin works best.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMS -->
+    <section id="programs" class="alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="prog_title">Tailored Music Programs</h2>
+          <p data-i18n="prog_sub">Every student receives a clear learning plan built around strong technique, musical expression, and steady confidence.</p>
+        </div>
+
+        <div class="cards-3">
+          <article class="card">
+            <div class="card-icon">&#127929;</div>
+            <h3 data-i18n="prog1_title">Children's Piano &amp; Violin</h3>
+            <p data-i18n="prog1_desc">Engaging, age-appropriate foundations that nurture a lifelong love of music while building healthy posture and note-reading habits.</p>
+            <ul>
+              <li data-i18n="prog1_b1">Ages 5–14 (complete beginners welcome)</li>
+              <li data-i18n="prog1_b2">Rhythm, ear training &amp; music reading</li>
+              <li data-i18n="prog1_b3">Weekly practice plans for parents</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">&#127891;</div>
+            <h3 data-i18n="prog2_title">Music Exam Preparation</h3>
+            <p data-i18n="prog2_desc">Focused coaching for graded practical and theory exams so students walk into the exam room calm, prepared, and musical.</p>
+            <ul>
+              <li data-i18n="prog2_b1">ABRSM, Trinity &amp; local graded exams</li>
+              <li data-i18n="prog2_b2">Scales, sight-reading &amp; aural skills</li>
+              <li data-i18n="prog2_b3">Mock exams &amp; detailed feedback</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">&#127931;</div>
+            <h3 data-i18n="prog3_title">Orchestra &amp; Audition Coaching</h3>
+            <p data-i18n="prog3_desc">Targeted preparation for school ensembles, youth orchestras, and scholarship or seating auditions.</p>
+            <ul>
+              <li data-i18n="prog3_b1">Orchestral excerpts &amp; bowing/phrasing</li>
+              <li data-i18n="prog3_b2">Ensemble listening &amp; tempo control</li>
+              <li data-i18n="prog3_b3">Stage presence &amp; audition confidence</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-QUESTION LESSON FINDER -->
+    <section id="finder">
+      <div class="container">
+        <div class="finder-box">
+          <h2 data-i18n="finder_title">3-Question Lesson &amp; Level Finder</h2>
+          <p class="sub" data-i18n="finder_sub">Not sure where to start? Answer three quick questions to see the recommended program and weekly lesson length.</p>
+
+          <div class="finder-grid">
+            <div>
+              <div class="q-group">
+                <span class="q-label" data-i18n="q1_label">1. Which instrument is the student interested in?</span>
+                <div class="choice-row" data-question="instrument">
+                  <button type="button" class="choice-btn selected" data-value="piano" data-i18n="opt_piano">Piano</button>
+                  <button type="button" class="choice-btn" data-value="violin" data-i18n="opt_violin">Violin</button>
+                  <button type="button" class="choice-btn" data-value="both" data-i18n="opt_both">Both / Unsure</button>
+                </div>
+              </div>
+
+              <div class="q-group">
+                <span class="q-label" data-i18n="q2_label">2. What is the student's age group?</span>
+                <div class="choice-row" data-question="age">
+                  <button type="button" class="choice-btn selected" data-value="5-7" data-i18n="opt_age1">5 – 7 years</button>
+                  <button type="button" class="choice-btn" data-value="8-12" data-i18n="opt_age2">8 – 12 years</button>
+                  <button type="button" class="choice-btn" data-value="13+" data-i18n="opt_age3">13+ years</button>
+                </div>
+              </div>
+
+              <div class="q-group">
+                <span class="q-label" data-i18n="q3_label">3. What is the main learning goal?</span>
+                <div class="choice-row" data-question="goal">
+                  <button type="button" class="choice-btn selected" data-value="foundations" data-i18n="opt_goal1">Beginner Foundations</button>
+                  <button type="button" class="choice-btn" data-value="exam" data-i18n="opt_goal2">Graded Exam Prep</button>
+                  <button type="button" class="choice-btn" data-value="orchestra" data-i18n="opt_goal3">Orchestra &amp; Auditions</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="finder-result" aria-live="polite">
+              <span class="result-badge" data-i18n="rec_badge">Recommended Plan</span>
+              <h3 id="recTitle">Children's Piano Foundations</h3>
+              <div class="result-meta">
+                <p><strong data-i18n="rec_length_label">Suggested Lesson Length:</strong> <span id="recLength">30 minutes / week</span></p>
+                <p id="recDesc" style="margin-top:8px;"></p>
+              </div>
+              <button type="button" class="btn btn-gold" id="prefillBtn" data-i18n="rec_btn">Pre-fill Trial Form &rarr;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="alt">
+      <div class="container about-grid">
+        <div class="about-photo">
+          <!-- EDIT: Drop teacher.jpg into the images/ folder -->
+          <img
+            src="images/teacher.jpg"
+            alt="Music teacher portrait"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="photo-fallback">
+            <div class="note-icon">&#127932;</div>
+            <strong data-i18n="about_photo_placeholder">Add teacher photo at images/teacher.jpg</strong>
+          </div>
+        </div>
+
+        <div>
+          <span class="eyebrow" data-i18n="about_eyebrow">Meet Your Teacher</span>
+          <!-- EDIT: Replace [Teacher's Name] with your niece's name -->
+          <h2 data-i18n="about_title">Patient Guidance, High Musical Standards</h2>
+          <!-- EDIT: Personalize this bio with her background, degrees, exam results, and orchestra experience -->
+          <p style="margin-top:16px; color:var(--muted);" data-i18n="about_p1">
+            Hello! I am [Teacher's Name], a dedicated piano and violin educator based in [City/Area]. I believe every child can develop genuine musical fluency when lessons combine warmth, clear structure, and encouraging feedback.
+          </p>
+          <p style="margin-top:12px; color:var(--muted);" data-i18n="about_p2">
+            Whether your child is touching the keyboard or bow for the first time, preparing for ABRSM or Trinity graded exams, or auditioning for a youth orchestra, we work step-by-step to build confident technique and expressive playing.
+          </p>
+
+          <div class="highlights">
+            <div class="highlight-item" data-i18n="hl_1">Piano &amp; Violin Specialist</div>
+            <div class="highlight-item" data-i18n="hl_2">In-Person &amp; Online Lessons</div>
+            <div class="highlight-item" data-i18n="hl_3">Exam &amp; Audition Experience</div>
+            <div class="highlight-item" data-i18n="hl_4">Parent Progress Updates</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="test_title">What Parents Say</h2>
+          <p data-i18n="test_sub">Real progress, joyful practice routines, and proud recital and exam milestones.</p>
+        </div>
+
+        <!-- EDIT: Replace with real parent testimonials as she collects them -->
+        <div class="cards-3">
+          <article class="card quote-card">
+            <p class="quote" data-i18n="t1_quote">"My 8-year-old looks forward to piano every week. In just one year she moved from her first scales to passing Grade 1 with Merit."</p>
+            <div class="quote-author" data-i18n="t1_author">— Parent of Piano Student (Age 8)</div>
+          </article>
+          <article class="card quote-card">
+            <p class="quote" data-i18n="t2_quote">"Her calm coaching transformed our son's violin intonation and bow control—he earned his spot in the school orchestra this term."</p>
+            <div class="quote-author" data-i18n="t2_author">— Parent of Violin Student (Age 12)</div>
+          </article>
+          <article class="card quote-card">
+            <p class="quote" data-i18n="t3_quote">"Clear weekly practice notes make it so easy for us as non-musical parents to support our daughter at home."</p>
+            <div class="quote-author" data-i18n="t3_author">— Parent of Beginner Violin Student (Age 6)</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING FORM (NETLIFY FORMS READY) -->
+    <section id="book" class="alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="book_title">Book a Trial Lesson</h2>
+          <p data-i18n="book_sub">Tell us a little about your child and musical goals. We will reply within 24 hours to schedule a trial lesson.</p>
+        </div>
+
+        <div class="booking-wrap">
+          <form
+            id="trialForm"
+            name="trial-lesson"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+          >
+            <input type="hidden" name="form-name" value="trial-lesson" />
+            <p class="hidden-field">
+              <label>Do not fill this out: <input name="bot-field" /></label>
+            </p>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="parentName" data-i18n="f_parent">Parent / Guardian Name *</label>
+                <input type="text" id="parentName" name="parent_name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email" data-i18n="f_email">Email Address *</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+
+              <div class="form-group">
+                <label for="phone" data-i18n="f_phone">Phone / WhatsApp *</label>
+                <input type="tel" id="phone" name="phone" required />
+              </div>
+
+              <div class="form-group">
+                <label for="studentAge" data-i18n="f_age">Student's Age</label>
+                <input type="text" id="studentAge" name="student_age" placeholder="e.g. 9" />
+              </div>
+
+              <div class="form-group">
+                <label for="instrument" data-i18n="f_instrument">Instrument</label>
+                <select id="instrument" name="instrument">
+                  <option value="Piano" data-i18n="opt_piano">Piano</option>
+                  <option value="Violin" data-i18n="opt_violin">Violin</option>
+                  <option value="Both / Unsure" data-i18n="opt_both">Both / Unsure</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="program" data-i18n="f_program">Program / Goal</label>
+                <select id="program" name="program">
+                  <option value="Children's Foundations" data-i18n="opt_goal1">Beginner Foundations</option>
+                  <option value="Graded Exam Prep" data-i18n="opt_goal2">Graded Exam Prep</option>
+                  <option value="Orchestra & Audition Coaching" data-i18n="opt_goal3">Orchestra &amp; Auditions</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="format" data-i18n="f_format">Preferred Lesson Format</label>
+                <select id="format" name="lesson_format">
+                  <option value="In-Person" data-i18n="fmt_inperson">In-Person</option>
+                  <option value="Online" data-i18n="fmt_online">Online</option>
+                  <option value="Either" data-i18n="fmt_either">Either In-Person or Online</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="notes" data-i18n="f_notes">Notes (experience level, exam grade, or preferred days)</label>
+                <textarea id="notes" name="notes" rows="4"></textarea>
+              </div>
+
+              <div class="form-group full">
+                <button type="submit" class="btn btn-primary" style="width:100%;" data-i18n="f_submit">Request Trial Lesson</button>
+              </div>
+            </div>
+
+            <div id="formStatus" class="form-status" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <!-- EDIT: Update studio name, location, email, and phone/WhatsApp -->
+          <div class="footer-brand">Harmony Studio</div>
+          <p style="margin-top:6px;" data-i18n="footer_tag">Piano &amp; Violin Lessons • Children, Exam Prep &amp; Orchestra</p>
+        </div>
+        <div>
+          <p><strong data-i18n="footer_contact">Contact</strong></p>
+          <p>Email: <a href="mailto:hello@example.com">hello@example.com</a></p>
+          <p>Phone / WhatsApp: +254 700 000 000</p>
+          <p data-i18n="footer_loc">Location: [City / Area] &amp; Online</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year"></span> Harmony Studio</span>
+        <span data-i18n="footer_rights">All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BUILT-IN BILINGUAL STUDIO ASSISTANT (FAQ WIDGET) -->
+  <button type="button" class="assistant-fab" id="assistantFab" aria-expanded="false">
+    <span>&#128172;</span>
+    <span data-i18n="chat_btn">Ask Studio</span>
+  </button>
+
+  <div class="assistant-panel" id="assistantPanel" role="dialog" aria-label="Studio Assistant">
+    <div class="assistant-header">
+      <strong data-i18n="chat_title">Studio Assistant</strong>
+      <button type="button" id="closeAssistant" aria-label="Close">&times;</button>
+    </div>
+    <div class="assistant-body" id="assistantBody">
+      <div class="bot-msg" id="botGreeting" data-i18n="chat_welcome">
+        Hello! Choose a quick question below, or click Book Trial to message the teacher directly.
+      </div>
+      <div class="faq-chips" id="faqChips"></div>
+      <div class="bot-msg" id="botAnswer" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       AI CHATBOT WIDGET PLACEHOLDER (Optional Free Tier Upgrade)
+       To replace the built-in FAQ widget with a live AI chatbot (such as
+       Asyntai, Botpress, HelpJet, or Tawk.to):
+       1. Paste your provider's <script> snippet right below this comment.
+       2. Remove or hide #assistantFab and #assistantPanel above.
+       ========================================================================= -->
+
+  <script>
+    // 1. BILINGUAL DICTIONARY (ENGLISH + KISWAHILI)
+    const translations = {
+      en: {
+        nav_programs: "Programs",
+        nav_finder: "Lesson Finder",
+        nav_about: "About",
+        nav_testimonials: "Testimonials",
+        nav_book: "Book Trial",
+        nav_cta: "Book a Trial",
+        hero_eyebrow: "Piano & Violin Lessons • In-Person & Online",
+        hero_title: "Joyful, Structured Piano & Violin Lessons for Young Musicians",
+        hero_lead: "Personalized one-on-one instruction for children, graded music exam candidates (ABRSM & Trinity), and students preparing for school or youth orchestra auditions.",
+        hero_cta_primary: "Book a Trial Lesson",
+        hero_cta_secondary: "Try the Lesson Finder",
+        badge_1: "✓ Ages 5 to 18",
+        badge_2: "✓ ABRSM & Trinity Exam Prep",
+        badge_3: "✓ Orchestra Audition Coaching",
+        hero_photo_placeholder: "Add your photo at images/hero.jpg",
+        hero_photo_hint: "A warm photo of the teacher with a piano or violin works best.",
+        prog_title: "Tailored Music Programs",
+        prog_sub: "Every student receives a clear learning plan built around strong technique, musical expression, and steady confidence.",
+        prog1_title: "Children's Piano & Violin",
+        prog1_desc: "Engaging, age-appropriate foundations that nurture a lifelong love of music while building healthy posture and note-reading habits.",
+        prog1_b1: "Ages 5–14 (complete beginners welcome)",
+        prog1_b2: "Rhythm, ear training & music reading",
+        prog1_b3: "Weekly practice plans for parents",
+        prog2_title: "Music Exam Preparation",
+        prog2_desc: "Focused coaching for graded practical and theory exams so students walk into the exam room calm, prepared, and musical.",
+        prog2_b1: "ABRSM, Trinity & local graded exams",
+        prog2_b2: "Scales, sight-reading & aural skills",
+        prog2_b3: "Mock exams & detailed feedback",
+        prog3_title: "Orchestra & Audition Coaching",
+        prog3_desc: "Targeted preparation for school ensembles, youth orchestras, and scholarship or seating auditions.",
+        prog3_b1: "Orchestral excerpts & bowing/phrasing",
+        prog3_b2: "Ensemble listening & tempo control",
+        prog3_b3: "Stage presence & audition confidence",
+        finder_title: "3-Question Lesson & Level Finder",
+        finder_sub: "Not sure where to start? Answer three quick questions to see the recommended program and weekly lesson length.",
+        q1_label: "1. Which instrument is the student interested in?",
+        q2_label: "2. What is the student's age group?",
+        q3_label: "3. What is the main learning goal?",
+        opt_piano: "Piano",
+        opt_violin: "Violin",
+        opt_both: "Both / Unsure",
+        opt_age1: "5 – 7 years",
+        opt_age2: "8 – 12 years",
+        opt_age3: "13+ years",
+        opt_goal1: "Beginner Foundations",
+        opt_goal2: "Graded Exam Prep",
+        opt_goal3: "Orchestra & Auditions",
+        rec_badge: "Recommended Plan",
+        rec_length_label: "Suggested Lesson Length:",
+        rec_btn: "Pre-fill Trial Form →",
+        about_photo_placeholder: "Add teacher photo at images/teacher.jpg",
+        about_eyebrow: "Meet Your Teacher",
+        about_title: "Patient Guidance, High Musical Standards",
+        about_p1: "Hello! I am [Teacher's Name], a dedicated piano and violin educator based in [City/Area]. I believe every child can develop genuine musical fluency when lessons combine warmth, clear structure, and encouraging feedback.",
+        about_p2: "Whether your child is touching the keyboard or bow for the first time, preparing for ABRSM or Trinity graded exams, or auditioning for a youth orchestra, we work step-by-step to build confident technique and expressive playing.",
+        hl_1: "Piano & Violin Specialist",
+        hl_2: "In-Person & Online Lessons",
+        hl_3: "Exam & Audition Experience",
+        hl_4: "Parent Progress Updates",
+        test_title: "What Parents Say",
+        test_sub: "Real progress, joyful practice routines, and proud recital and exam milestones.",
+        t1_quote: "\"My 8-year-old looks forward to piano every week. In just one year she moved from her first scales to passing Grade 1 with Merit.\"",
+        t1_author: "— Parent of Piano Student (Age 8)",
+        t2_quote: "\"Her calm coaching transformed our son's violin intonation and bow control—he earned his spot in the school orchestra this term.\"",
+        t2_author: "— Parent of Violin Student (Age 12)",
+        t3_quote: "\"Clear weekly practice notes make it so easy for us as non-musical parents to support our daughter at home.\"",
+        t3_author: "— Parent of Beginner Violin Student (Age 6)",
+        book_title: "Book a Trial Lesson",
+        book_sub: "Tell us a little about your child and musical goals. We will reply within 24 hours to schedule a trial lesson.",
+        f_parent: "Parent / Guardian Name *",
+        f_email: "Email Address *",
+        f_phone: "Phone / WhatsApp *",
+        f_age: "Student's Age",
+        f_instrument: "Instrument",
+        f_program: "Program / Goal",
+        f_format: "Preferred Lesson Format",
+        fmt_inperson: "In-Person",
+        fmt_online: "Online",
+        fmt_either: "Either In-Person or Online",
+        f_notes: "Notes (experience level, exam grade, or preferred days)",
+        f_submit: "Request Trial Lesson",
+        footer_tag: "Piano & Violin Lessons • Children, Exam Prep & Orchestra",
+        footer_contact: "Contact",
+        footer_loc: "Location: [City / Area] & Online",
+        footer_rights: "All rights reserved.",
+        chat_btn: "Ask Studio",
+        chat_title: "Studio Assistant",
+        chat_welcome: "Hello! Choose a quick question below, or scroll to Book Trial to message the teacher directly.",
+        form_success: "Thank you! Your trial lesson request has been sent. We will reply within 24 hours.",
+        form_error: "Something went wrong sending the form. Please email or WhatsApp us directly."
+      },
+      sw: {
+        nav_programs: "Programu",
+        nav_finder: "Chagua Somo",
+        nav_about: "Kuhusu",
+        nav_testimonials: "Ushuhuda",
+        nav_book: "Weka Jaribio",
+        nav_cta: "Weka Somo la Jaribio",
+        hero_eyebrow: "Masomo ya Piano na Violini • Ana kwa Ana na Mtandaoni",
+        hero_title: "Masomo ya Piano na Violini yenye Furaha na Mpangilio kwa Watoto",
+        hero_lead: "Mafunzo ya mtu mmoja mmoja kwa watoto, wanafunzi wanaojiandaa kwa mitihani ya muziki (ABRSM na Trinity), na wanaojiandaa kwa majaribio ya okestra ya shule au vijana.",
+        hero_cta_primary: "Weka Somo la Jaribio",
+        hero_cta_secondary: "Tumia Kichagua Somo",
+        badge_1: "✓ Umri wa miaka 5 hadi 18",
+        badge_2: "✓ Maandalizi ya Mitihani (ABRSM/Trinity)",
+        badge_3: "✓ Maandalizi ya Okestra",
+        hero_photo_placeholder: "Weka picha yako kwenye images/hero.jpg",
+        hero_photo_hint: "Picha nzuri ya mwalimu akiwa na piano au violini inafaa zaidi.",
+        prog_title: "Programu za Muziki Zilizopangwa",
+        prog_sub: "Kila mwanafunzi hupata mpango maalum wa kujenga mbinu bora, ubunifu wa muziki, na kujiamini.",
+        prog1_title: "Piano na Violini kwa Watoto",
+        prog1_desc: "Misingi ya kufurahisha inayolingana na umri wa mtoto ili kukuza upendo wa muziki, mkao sahihi, na usomaji wa noti.",
+        prog1_b1: "Umri wa miaka 5–14 (wanaoanza kabisa wanakaribishwa)",
+        prog1_b2: "Mdundo, kusikiliza na kusoma noti",
+        prog1_b3: "Mwongozo wa mazoezi ya wiki kwa wazazi",
+        prog2_title: "Maandalizi ya Mitihani ya Muziki",
+        prog2_desc: "Mafunzo ya kina kwa mitihani ya vitendo na nadharia ili mwanafunzi aingie chumba cha mtihani akiwa ametulia na amejiandaa.",
+        prog2_b1: "Mitihani ya ABRSM, Trinity na mingineyo",
+        prog2_b2: "Skeli, kusoma papo hapo na kusikiliza",
+        prog2_b3: "Mitihani ya majaribio na mrejesho wa kina",
+        prog3_title: "Mafunzo ya Okestra na Majaribio",
+        prog3_desc: "Maandalizi maalum kwa vikundi vya shule, okestra za vijana, na majaribio ya kujiunga na bendi au okestra.",
+        prog3_b1: "Vipande vya okestra na mbinu za upinde",
+        prog3_b2: "Kusikiliza kundi na kudhibiti kasi",
+        prog3_b3: "Kujiamini jukwaani na kwenye majaribio",
+        finder_title: "Kichagua Somo na Kiwango (Maswali 3)",
+        finder_sub: "Hujui uanzie wapi? Jibu maswali matatu ya haraka ili kuona programu na muda unaofaa wa somo la wiki.",
+        q1_label: "1. Mwanafunzi anapenda ala gani?",
+        q2_label: "2. Mwanafunzi ana umri gani?",
+        q3_label: "3. Lengo kuu la kujifunza ni lipi?",
+        opt_piano: "Piano",
+        opt_violin: "Violini",
+        opt_both: "Zote / Bado hatujaamua",
+        opt_age1: "Miaka 5 – 7",
+        opt_age2: "Miaka 8 – 12",
+        opt_age3: "Miaka 13+",
+        opt_goal1: "Misingi kwa Wanaoanza",
+        opt_goal2: "Maandalizi ya Mitihani",
+        opt_goal3: "Okestra na Majaribio",
+        rec_badge: "Mpango Unaopendekezwa",
+        rec_length_label: "Muda Unaopendekezwa:",
+        rec_btn: "Jaza Fomu ya Jaribio →",
+        about_photo_placeholder: "Weka picha ya mwalimu kwenye images/teacher.jpg",
+        about_eyebrow: "Kutana na Mwalimu",
+        about_title: "Uongozi wa Subira na Viwango vya Juu vya Muziki",
+        about_p1: "Habari! Mimi ni [Jina la Mwalimu], mwalimu wa piano na violini katika [Mji/Eneo]. Ninaamini kila mtoto anaweza kuwa hodari wa muziki anapofundishwa kwa upendo, mpangilio mzuri, na kutia moyo.",
+        about_p2: "Iwe mtoto wako anagusa piano au violini kwa mara ya kwanza, anajiandaa kwa mitihani ya ABRSM/Trinity, au anataka kujiunga na okestra ya vijana, tunatembea hatua kwa hatua kujenga ustadi na kujiamini.",
+        hl_1: "Mtaalamu wa Piano na Violini",
+        hl_2: "Ana kwa Ana na Mtandaoni",
+        hl_3: "Uzoefu wa Mitihani na Okestra",
+        hl_4: "Taarifa za Maendeleo kwa Wazazi",
+        test_title: "Wazazi Wanasema Nini",
+        test_sub: "Maendeleo ya kweli, mazoezi yenye furaha, na mafanikio ya mitihani na maonyesho.",
+        t1_quote: "\"Mtoto wangu wa miaka 8 husubiri somo la piano kwa hamu kila wiki. Ndani ya mwaka mmoja alifaulu Grade 1 kwa Merit.\"",
+        t1_author: "— Mzazi wa Mwanafunzi wa Piano (Miaka 8)",
+        t2_quote: "\"Utulivu na mbinu zake ziliboresha sana uchezaji wa violini wa mwanangu—alichaguliwa kujiunga na okestra ya shule muhula huu.\"",
+        t2_author: "— Mzazi wa Mwanafunzi wa Violini (Miaka 12)",
+        t3_quote: "\"Maelekezo ya wazi ya mazoezi ya kila wiki yanaturahisishia sana kumsaidia binti yetu nyumbani.\"",
+        t3_author: "— Mzazi wa Mwanafunzi wa Violini (Miaka 6)",
+        book_title: "Weka Somo la Jaribio",
+        book_sub: "Tuambie kidogo kuhusu mtoto wako na malengo yake ya muziki. Tutajibu ndani ya saa 24 kupanga somo la jaribio.",
+        f_parent: "Jina la Mzazi / Mlezi *",
+        f_email: "Barua Pepe *",
+        f_phone: "Simu / WhatsApp *",
+        f_age: "Umri wa Mwanafunzi",
+        f_instrument: "Ala ya Muziki",
+        f_program: "Programu / Lengo",
+        f_format: "Aina ya Somo Unayopendelea",
+        fmt_inperson: "Ana kwa Ana",
+        fmt_online: "Mtandaoni",
+        fmt_either: "Yoyote (Ana kwa Ana au Mtandaoni)",
+        f_notes: "Maelezo ya ziada (kiwango, daraja la mtihani, au siku zinazofaa)",
+        f_submit: "Tuma Ombi la Somo la Jaribio",
+        footer_tag: "Masomo ya Piano na Violini • Watoto, Mitihani na Okestra",
+        footer_contact: "Mawasiliano",
+        footer_loc: "Eneo: [Mji / Eneo] na Mtandaoni",
+        footer_rights: "Haki zote zimehifadhiwa.",
+        chat_btn: "Uliza Studio",
+        chat_title: "Msaidizi wa Studio",
+        chat_welcome: "Habari! Chagua swali la haraka hapa chini, au nenda kwenye fomu ya Weka Jaribio kuwasiliana na mwalimu moja kwa moja.",
+        form_success: "Asante! Ombi lako la somo la jaribio limetumwa. Tutawasiliana nawe ndani ya saa 24.",
+        form_error: "Hitilafu imetokea wakati wa kutuma fomu. Tafadhali wasiliana nasi kwa barua pepe au WhatsApp."
+      }
+    };
+
+    const faqData = {
+      en: [
+        { q: "What ages do you teach?", a: "We welcome children from age 5 through teens (18). Younger beginners start with 30-minute lessons designed to keep focus high and fun." },
+        { q: "Which music exams do you prepare for?", a: "We prepare students for ABRSM and Trinity graded practical and theory exams, including scales, sight-reading, aural training, and mock exams." },
+        { q: "Do we need a piano or violin at home?", a: "Yes, regular short practice at home helps students progress quickly. During the trial lesson we can guide you on affordable keyboards or properly sized violins." },
+        { q: "How do I book a trial lesson?", a: "Use the Book a Trial Lesson form on this page—or try the 3-Question Lesson Finder to pre-fill the form automatically." }
+      ],
+      sw: [
+        { q: "Mnafundisha watoto wa umri gani?", a: "Tunapokea watoto kuanzia umri wa miaka 5 hadi vijana wa miaka 18. Watoto wadogo huanza na vipindi vya dakika 30 vyenye mvuto na furaha." },
+        { q: "Mnaandaa wanafunzi kwa mitihani gani?", a: "Tunaandaa wanafunzi kwa mitihani ya ABRSM na Trinity (vitendo na nadharia), ikijumuisha skeli, kusoma noti papo hapo, na mitihani ya majaribio." },
+        { q: "Je, tunahitaji piano au violini nyumbani?", a: "Ndiyo, mazoezi mafupi ya mara kwa mara nyumbani husaidia maendeleo ya haraka. Kwenye somo la jaribio tutakushauri kuhusu kibodi nafuu au saizi sahihi ya violini." },
+        { q: "Ninawezaje kuweka somo la jaribio?", a: "Jaza fomu ya Weka Somo la Jaribio hapa chini, au tumia Kichagua Somo (Maswali 3) ili kujaza fomu hiyo moja kwa moja." }
+      ]
+    };
+
+    let currentLang = localStorage.getItem('studio_lang') || 'en';
+    const finderState = { instrument: 'piano', age: '5-7', goal: 'foundations' };
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      localStorage.setItem('studio_lang', lang);
+      document.documentElement.lang = lang;
+
+      document.getElementById('btnEn').classList.toggle('active', lang === 'en');
+      document.getElementById('btnSw').classList.toggle('active', lang === 'sw');
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang][key]) {
+          el.textContent = translations[lang][key];
+        }
+      });
+
+      updateRecommendation();
+      renderFaqChips();
+    }
+
+    // 2. LESSON FINDER LOGIC
+    function updateRecommendation() {
+      const { instrument, age, goal } = finderState;
+      const isSw = currentLang === 'sw';
+
+      const instLabel = instrument === 'piano'
+        ? (isSw ? 'Piano' : 'Piano')
+        : instrument === 'violin'
+          ? (isSw ? 'Violini' : 'Violin')
+          : (isSw ? 'Piano / Violini' : 'Piano & Violin');
+
+      let duration = '30 min';
+      if (goal === 'orchestra' || age === '13+') {
+        duration = isSw ? 'Dakika 60 / wiki' : '60 minutes / week';
+      } else if (goal === 'exam' || age === '8-12') {
+        duration = isSw ? 'Dakika 45 / wiki' : '45 minutes / week';
+      } else {
+        duration = isSw ? 'Dakika 30 / wiki' : '30 minutes / week';
+      }
+
+      let title = '';
+      let desc = '';
+
+      if (goal === 'foundations') {
+        title = isSw ? `Misingi ya ${instLabel} kwa Watoto` : `Children's ${instLabel} Foundations`;
+        desc = isSw
+          ? 'Inazingatia mkao sahihi, mdundo, kusoma noti, na kujenga furaha ya mazoezi ya nyumbani.'
+          : 'Focuses on healthy posture, rhythm, note-reading, and building joyful weekly practice habits.';
+      } else if (goal === 'exam') {
+        title = isSw ? `Maandalizi ya Mitihani (${instLabel})` : `${instLabel} Graded Exam Prep`;
+        desc = isSw
+          ? 'Mpango kamili wa nyimbo za mtihani, skeli, kusoma papo hapo, kusikiliza, na mitihani ya majaribio.'
+          : 'Structured coaching covering exam pieces, scales, sight-reading, aural skills, and mock exams.';
+      } else {
+        title = isSw ? `Mafunzo ya Okestra na Majaribio (${instLabel})` : `${instLabel} Orchestra & Audition Coaching`;
+        desc = isSw
+          ? 'Maandalizi ya vipande vya okestra, ushirikiano wa sauti, udhibiti wa kasi, na kujiamini jukwaani.'
+          : 'Targeted work on orchestral excerpts, ensemble listening, tempo control, and audition confidence.';
+      }
+
+      document.getElementById('recTitle').textContent = title;
+      document.getElementById('recLength').textContent = duration;
+      document.getElementById('recDesc').textContent = desc;
+    }
+
+    document.querySelectorAll('.choice-row').forEach(row => {
+      row.addEventListener('click', (e) => {
+        const btn = e.target.closest('.choice-btn');
+        if (!btn) return;
+        const q = row.getAttribute('data-question');
+        row.querySelectorAll('.choice-btn').forEach(b => b.classList.remove('selected'));
+        btn.classList.add('selected');
+        finderState[q] = btn.getAttribute('data-value');
+        updateRecommendation();
+      });
+    });
+
+    document.getElementById('prefillBtn').addEventListener('click', () => {
+      const instMap = { piano: 'Piano', violin: 'Violin', both: 'Both / Unsure' };
+      const progMap = {
+        foundations: "Children's Foundations",
+        exam: 'Graded Exam Prep',
+        orchestra: 'Orchestra & Audition Coaching'
+      };
+      document.getElementById('instrument').value = instMap[finderState.instrument];
+      document.getElementById('program').value = progMap[finderState.goal];
+      document.getElementById('studentAge').value = finderState.age;
+
+      const recTitle = document.getElementById('recTitle').textContent;
+      const recLength = document.getElementById('recLength').textContent;
+      document.getElementById('notes').value = `Lesson Finder recommendation: ${recTitle} (${recLength}).`;
+
+      document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // 3. FLOATING FAQ ASSISTANT
+    function renderFaqChips() {
+      const container = document.getElementById('faqChips');
+      const answerBox = document.getElementById('botAnswer');
+      answerBox.style.display = 'none';
+      container.innerHTML = '';
+      faqData[currentLang].forEach(item => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'faq-chip';
+        btn.textContent = item.q;
+        btn.addEventListener('click', () => {
+          answerBox.textContent = item.a;
+          answerBox.style.display = 'block';
+        });
+        container.appendChild(btn);
+      });
+    }
+
+    const assistantFab = document.getElementById('assistantFab');
+    const assistantPanel = document.getElementById('assistantPanel');
+    assistantFab.addEventListener('click', () => {
+      const open = assistantPanel.classList.toggle('open');
+      assistantFab.setAttribute('aria-expanded', String(open));
+    });
+    document.getElementById('closeAssistant').addEventListener('click', () => {
+      assistantPanel.classList.remove('open');
+      assistantFab.setAttribute('aria-expanded', 'false');
+    });
+
+    // 4. MOBILE MENU
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+    // 5. NETLIFY AJAX FORM SUBMISSION
+    const trialForm = document.getElementById('trialForm');
+    const formStatus = document.getElementById('formStatus');
+    trialForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const formData = new FormData(trialForm);
+      try {
+        const res = await fetch('/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: new URLSearchParams(formData).toString()
+        });
+        if (res.ok) {
+          formStatus.className = 'form-status success';
+          formStatus.textContent = translations[currentLang].form_success;
+          trialForm.reset();
+        } else {
+          throw new Error('Submission failed');
+        }
+      } catch (err) {
+        formStatus.className = 'form-status error';
+        formStatus.textContent = translations[currentLang].form_error;
+      }
+    });
+
+    // INIT
+    document.getElementById('year').textContent = new Date().getFullYear();
+    setLanguage(currentLang);
+  </script>
+</body>
+</html>
